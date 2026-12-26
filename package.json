@@ -2,7 +2,7 @@
   "dependencies": {
     "@napi-rs/canvas": "^1.1.0",
     "ascii-table": "^0.0.9",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "better-sqlite3": "^13.0.3",
     "cron": "^4.4.0",
     "discord.js": "^14.27.0",
